@@ -1,42 +1,82 @@
 # Game & App Design Architect
 
-A Claude skill for turning game and app ideas into structured, polished, implementation-ready design work.
+A practical Claude skill for turning early ideas into clear, usable designs and build-ready plans. It supports beginners, designers, developers, founders, and product teams.
 
-## What it helps with
+Design games, mobile apps, websites, SaaS products, dashboards, and interactive experiences—from first concept to user flows, visual systems, prototypes, and developer handoff.
 
-- Game concepts, gameplay loops, modes, HUDs, menus, and progression
-- Mobile and web app UX, navigation, onboarding, and screen flows
-- Visual directions and reusable design systems
-- Interaction specifications and responsive behavior
-- Developer handoff briefs and prototype planning
+## What it can help you do
 
-## Install
+- Turn a rough idea into a structured product concept and MVP.
+- Design game loops, mechanics, levels, HUDs, menus, progression, and multiplayer flows.
+- Plan mobile and web app navigation, onboarding, dashboards, forms, and key journeys.
+- Create visual directions, design systems, reusable components, and responsive layouts.
+- Specify interactions, accessibility, and loading/empty/error/offline states.
+- Review existing experiences and suggest prioritized improvements.
+- Prepare implementation briefs and acceptance criteria for developers or AI coding tools.
 
-1. Download or clone this repository.
-2. Use the `game-app-design-architect` folder as the skill folder.
-3. Place the folder in the Claude skills location supported by your Claude environment, or upload the skill folder through Claude's skill interface if available.
-4. Start a conversation describing the game or app you want to design.
+## Designed for different experience levels
 
-## Example prompts
+- **Beginners:** guided steps, plain-language explanations, examples, and sensible defaults.
+- **Designers:** detailed UX, visual systems, component behavior, and edge cases.
+- **Developers:** implementation notes, responsive rules, states, and acceptance criteria.
+- **Founders and product teams:** audience, value proposition, MVP scope, and product priorities.
 
-- Design the complete UX flow for a realistic mobile racing game.
-- Create a clean onboarding and dashboard experience for a finance app.
-- Define a reusable design system for an Android productivity app.
-- Turn this game idea into a screen inventory and implementation brief.
+The skill adapts to the user's language and avoids unnecessary questionnaires.
 
-## Structure
+## Quick examples
+
+Try asking Claude:
+
+- "I have an idea for a mobile game but don't know where to start. Guide me."
+- "Design a complete UX flow for a realistic racing game."
+- "Plan an MVP for a habit-tracking app."
+- "Create a modern dashboard for a SaaS product."
+- "Review this screen and tell me what to improve."
+- "Build a reusable design system for my mobile app."
+- "Turn this feature into developer-ready specifications."
+- "Create a prototype plan with all screens and interactions."
+
+More reusable prompts are available in [examples/prompt-library.md](examples/prompt-library.md).
+
+## Installation
+
+1. Download this repository or clone it.
+2. Use the repository folder as the skill folder.
+3. Install it using the skills workflow supported by your Claude environment.
+4. Start with one of the example prompts above.
+
+Follow the current Claude documentation for the exact installation method supported by your account and environment.
+
+## Repository structure
 
 ```text
 game-app-design-architect/
 ├── SKILL.md
 ├── README.md
+├── LICENSE
 ├── references/
 │   ├── game-design-checklist.md
 │   └── app-design-checklist.md
-└── templates/
-    ├── design-brief.md
-    └── screen-spec.md
+├── templates/
+│   ├── design-brief.md
+│   └── screen-spec.md
+└── examples/
+    └── prompt-library.md
 ```
+
+## How to get the best results
+
+1. Describe what you want to build in your own words.
+2. Mention the target platform if you know it.
+3. Share screenshots, sketches, or existing requirements when available.
+4. Ask for one deliverable at a time if the project is large.
+5. Ask Claude to explain assumptions before implementation when accuracy matters.
+
+You do not need to know design terminology to use this skill.
+
+## Contributing
+
+Suggestions, bug reports, examples, and improvements are welcome. Keep contributions practical, inclusive, accessible, and useful across different platforms and experience levels.
 
 ## License
 
